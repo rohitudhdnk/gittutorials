@@ -1,4 +1,4 @@
-# My Project
+﻿# My Project
 
 A short description of what this project does and why it is useful.
 
@@ -69,6 +69,6 @@ a license, remove this section until you do.
 
 ## Contact
 
--   **Name:** Your Name
+-   **Name:** Your Name is good
 -   **GitHub:** https://github.com/your-username
 -   **Email:** your-email@example.com
